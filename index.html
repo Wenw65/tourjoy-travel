@@ -3,31 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>途悦国旅 - 首页 | 国内外精品旅游线路</title>
-  <meta name="description" content="途悦国旅提供国内游、出境游、邮轮度假等精品线路，纯玩无购物，一价全含。">
+  <title>神舟国旅集团 - 首页 | 国内外精品旅游线路</title>
+  <meta name="description" content="神舟国旅集团提供国内游、出境游等精品线路，纯玩无购物，一价全含。">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <!-- 顶部导航 -->
-  <header class="site-header" id="siteHeader">
-    <div class="container nav-wrap">
+  <div class="top-bar">
+    <div class="container top-wrap">
+      <span class="top-left"><b>AAAAA级</b> 国际旅行社 · 业务许可证 L-BJ-CJ00080</span>
+      <span class="top-right">工作日 9:00-21:00 · 周末 9:00-18:00</span>
+    </div>
+  </div>
+  <div class="logo-bar">
+    <div class="container logo-wrap">
       <a class="logo" href="index.html">
-        <span class="logo-name">途悦<span>国旅</span></span>
-        <span class="logo-en">TOURJOY TRAVEL</span>
+        <img class="logo-img" src="images/logo.jpg" alt="神舟国旅集团">
       </a>
+      <form class="logo-search" id="globalSearch">
+        <div class="search-box">
+          <input type="text" id="globalSearchInput" placeholder="请输入目的地、线路或标签关键词">
+          <button type="submit">搜索</button>
+        </div>
+      </form>
+      <div class="hotline">
+        <span class="hotline-label">全国服务热线</span>
+        <span class="hotline-num">400-690-6676</span>
+      </div>
       <button class="menu-btn" id="menuBtn" aria-label="打开菜单">☰</button>
-      <nav class="main-nav" id="mainNav">
-        <ul>
-          <li><a href="index.html" class="active">首页</a></li>
+    </div>
+  </div>
+  <nav class="main-nav" id="mainNav">
+    <div class="container">
+      <ul>
+          <li><a href="index.html" class="active">主页</a></li>
           <li><a href="guonei.html">国内游</a></li>
           <li><a href="chujing.html">出境游</a></li>
-          <li><a href="youlun.html">邮轮度假</a></li>
+          <li><a href="visa.html">办签证</a></li>
           <li><a href="about.html">关于我们</a></li>
-        </ul>
-      </nav>
+      </ul>
     </div>
-  </header>
+  </nav>
 
   <!-- 首页轮播 Banner -->
   <section class="hero">
@@ -38,8 +55,8 @@
     </div>
     <div class="hero-mask"></div>
     <div class="hero-content container">
-      <span class="hero-tag">定制旅行 · 品质出游</span>
-      <h1>途悦相伴，去看更大的世界</h1>
+      <span class="hero-tag">品质出行 · 纯玩无忧</span>
+      <h1>神舟国旅，陪你去看更大的世界</h1>
       <p class="hero-sub">精选国内外热门目的地，一价全含，纯玩无忧</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="guonei.html">开始旅程</a>
@@ -59,77 +76,77 @@
         <h2>热门目的地</h2>
         <p>山海湖城，总有一条线路适合你</p>
       </div>
-      <div class="grid">
-        <article class="tour-card reveal">
+    <div class="grid">
+        <article class="tour-card reveal" data-id="g1">
           <div class="card-img"><img src="images/p06.jpg" alt="西藏秘境"></div>
           <div class="card-body">
             <span class="card-tag">国内长线</span>
             <h3>秘境西藏 · 拉萨林芝11日</h3>
             <p class="card-desc">布达拉宫 · 雅鲁藏布大峡谷 · 鲁朗林海</p>
-            <div class="card-foot"><span class="price">¥4680 <em>起/人</em></span><a class="card-link" href="about.html">咨询</a></div>
+            <div class="card-foot"><span class="price">¥4680 <em>起/人</em></span><a class="card-link" href="detail.html#g1">查看详情</a></div>
           </div>
         </article>
-        <article class="tour-card reveal">
+        <article class="tour-card reveal" data-id="g2">
           <div class="card-img"><img src="images/p09.jpg" alt="云南洱海"></div>
           <div class="card-body">
             <span class="card-tag">云南长线</span>
             <h3>风花雪月 · 大理洱海环游</h3>
             <p class="card-desc">洱海骑行 · 双廊古镇 · 玉龙雪山</p>
-            <div class="card-foot"><span class="price">¥4080 <em>起/人</em></span><a class="card-link" href="about.html">咨询</a></div>
+            <div class="card-foot"><span class="price">¥4080 <em>起/人</em></span><a class="card-link" href="detail.html#g2">查看详情</a></div>
           </div>
         </article>
-        <article class="tour-card reveal">
+        <article class="tour-card reveal" data-id="g3">
           <div class="card-img"><img src="images/p10.jpg" alt="大理三塔"></div>
           <div class="card-body">
             <span class="card-tag">云南长线</span>
             <h3>苍山洱海 · 昆大丽6日游</h3>
             <p class="card-desc">崇圣寺三塔 · 大理古城 · 丽江古城</p>
-            <div class="card-foot"><span class="price">¥3580 <em>起/人</em></span><a class="card-link" href="about.html">咨询</a></div>
+            <div class="card-foot"><span class="price">¥3580 <em>起/人</em></span><a class="card-link" href="detail.html#g3">查看详情</a></div>
           </div>
         </article>
-        <article class="tour-card reveal">
+        <article class="tour-card reveal" data-id="g4">
           <div class="card-img"><img src="images/p11.jpg" alt="江南水乡"></div>
           <div class="card-body">
             <span class="card-tag">华东短线</span>
             <h3>水墨江南 · 古镇石桥漫步</h3>
             <p class="card-desc">小桥流水 · 白墙黛瓦 · 江南园林</p>
-            <div class="card-foot"><span class="price">¥2280 <em>起/人</em></span><a class="card-link" href="about.html">咨询</a></div>
+            <div class="card-foot"><span class="price">¥2280 <em>起/人</em></span><a class="card-link" href="detail.html#g4">查看详情</a></div>
           </div>
         </article>
-        <article class="tour-card reveal">
+        <article class="tour-card reveal" data-id="g9">
           <div class="card-img"><img src="images/p07.jpg" alt="海南海岛"></div>
           <div class="card-body">
             <span class="card-tag">海岛度假</span>
             <h3>碧海银沙 · 海南双飞5日</h3>
             <p class="card-desc">阳光沙滩 · 椰林海岸 · 纯玩0购物</p>
-            <div class="card-foot"><span class="price">¥4080 <em>起/人</em></span><a class="card-link" href="about.html">咨询</a></div>
+            <div class="card-foot"><span class="price">¥4080 <em>起/人</em></span><a class="card-link" href="detail.html#g9">查看详情</a></div>
           </div>
         </article>
-        <article class="tour-card reveal">
+        <article class="tour-card reveal" data-id="g8">
           <div class="card-img"><img src="images/p15.jpg" alt="青山湖泊"></div>
           <div class="card-body">
             <span class="card-tag">山水观光</span>
             <h3>青山碧水 · 黔东南秘境之旅</h3>
             <p class="card-desc">峡谷溪流 · 梯田村寨 · 原生态风光</p>
-            <div class="card-foot"><span class="price">¥2980 <em>起/人</em></span><a class="card-link" href="about.html">咨询</a></div>
+            <div class="card-foot"><span class="price">¥2980 <em>起/人</em></span><a class="card-link" href="detail.html#g8">查看详情</a></div>
           </div>
         </article>
-        <article class="tour-card reveal">
+        <article class="tour-card reveal" data-id="g7">
           <div class="card-img"><img src="images/p14.jpg" alt="长城秋景"></div>
           <div class="card-body">
             <span class="card-tag">文化古迹</span>
             <h3>长城秋色 · 古都文化巡礼</h3>
             <p class="card-desc">巍巍长城 · 名山古刹 · 秋日层林尽染</p>
-            <div class="card-foot"><span class="price">¥2480 <em>起/人</em></span><a class="card-link" href="about.html">咨询</a></div>
+            <div class="card-foot"><span class="price">¥2480 <em>起/人</em></span><a class="card-link" href="detail.html#g7">查看详情</a></div>
           </div>
         </article>
-        <article class="tour-card reveal">
-          <div class="card-img"><img src="images/p17.jpg" alt="冰川极地"></div>
+        <article class="tour-card reveal" data-id="g5">
+          <div class="card-img"><img src="images/p12.jpg" alt="荷塘湖光"></div>
           <div class="card-body">
-            <span class="card-tag">极地探索</span>
-            <h3>冰川峡湾 · 北欧极地探秘</h3>
-            <p class="card-desc">极地海豹 · 冰川雪原 · 峡湾风光</p>
-            <div class="card-foot"><span class="price">¥24999 <em>起/人</em></span><a class="card-link" href="about.html">咨询</a></div>
+            <span class="card-tag">风光休闲</span>
+            <h3>荷塘绿意 · 湖光山色休闲游</h3>
+            <p class="card-desc">荷花碧水 · 田园风光 · 慢节奏出行</p>
+            <div class="card-foot"><span class="price">¥1980 <em>起/人</em></span><a class="card-link" href="detail.html#g5">查看详情</a></div>
           </div>
         </article>
       </div>
@@ -166,41 +183,41 @@
         <h2>精选出境线路</h2>
         <p>飞越山海，遇见不一样的风土人情</p>
       </div>
-      <div class="grid grid-3">
-        <article class="tour-card reveal">
+      <div class="grid">
+        <article class="tour-card reveal" data-id="c2">
           <div class="card-img"><img src="images/p03.jpg" alt="伦敦泰晤士河"></div>
           <div class="card-body">
             <span class="card-tag">欧洲长线</span>
             <h3>伦敦风情 · 泰晤士河畔漫步</h3>
             <p class="card-desc">经典名城 · 英伦建筑 · 河岸风光</p>
-            <div class="card-foot"><span class="price">¥11999 <em>起/人</em></span><a class="card-link" href="about.html">咨询</a></div>
+            <div class="card-foot"><span class="price">¥11999 <em>起/人</em></span><a class="card-link" href="detail.html#c2">查看详情</a></div>
           </div>
         </article>
-        <article class="tour-card reveal">
+        <article class="tour-card reveal" data-id="c8">
           <div class="card-img"><img src="images/p28.jpg" alt="圣托里尼"></div>
           <div class="card-body">
             <span class="card-tag">希腊海岛</span>
             <h3>爱琴海畔 · 圣托里尼蓝顶小镇</h3>
             <p class="card-desc">蓝白童话 · 落日海湾 · 海岛浪漫</p>
-            <div class="card-foot"><span class="price">¥33800 <em>起/人</em></span><a class="card-link" href="about.html">咨询</a></div>
+            <div class="card-foot"><span class="price">¥33800 <em>起/人</em></span><a class="card-link" href="detail.html#c8">查看详情</a></div>
           </div>
         </article>
-        <article class="tour-card reveal">
+        <article class="tour-card reveal" data-id="c5">
           <div class="card-img"><img src="images/p18.jpg" alt="北欧港口"></div>
           <div class="card-body">
             <span class="card-tag">北欧风光</span>
             <h3>北欧港口 · 峡湾静谧之旅</h3>
             <p class="card-desc">彩色木屋 · 港湾游船 · 北欧小镇</p>
-            <div class="card-foot"><span class="price">¥24999 <em>起/人</em></span><a class="card-link" href="about.html">咨询</a></div>
+            <div class="card-foot"><span class="price">¥24999 <em>起/人</em></span><a class="card-link" href="detail.html#c5">查看详情</a></div>
           </div>
         </article>
-        <article class="tour-card reveal">
-          <div class="card-img"><img src="images/p22.jpg" alt="欧洲老城"></div>
+        <article class="tour-card reveal" data-id="c1">
+          <div class="card-img"><img src="images/p02.jpg" alt="都市海滨"></div>
           <div class="card-body">
-            <span class="card-tag">中欧文化</span>
-            <h3>欧洲老城 · 历史人文巡礼</h3>
-            <p class="card-desc">古城街巷 · 教堂广场 · 欧式风情</p>
-            <div class="card-foot"><span class="price">¥18699 <em>起/人</em></span><a class="card-link" href="about.html">咨询</a></div>
+            <span class="card-tag">都市观光</span>
+            <h3>现代都市 · 海滨名城漫步</h3>
+            <p class="card-desc">高楼天际线 · 河流穿城 · 都市风光</p>
+            <div class="card-foot"><span class="price">¥17980 <em>起/人</em></span><a class="card-link" href="detail.html#c1">查看详情</a></div>
           </div>
         </article>
       </div>
@@ -212,7 +229,7 @@
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">WHY CHOOSE US</span>
-        <h2>选择途悦的理由</h2>
+        <h2>选择神舟国旅的理由</h2>
         <p>专业团队保驾护航，让每一次出行都安心舒心</p>
       </div>
       <div class="advantage-grid">
@@ -244,7 +261,8 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <div class="logo-name">途悦<span>国旅</span></div>
+        <div class="logo-name">神舟国旅集团</div>
+        <div class="logo-en">BTG International Travel &amp; Tours</div>
         <p>专注品质旅行，为游客甄选国内外热门目的地与精品线路，让每一次出发都值得回味。</p>
       </div>
       <div>
@@ -253,7 +271,6 @@
           <li><a href="index.html">首页</a></li>
           <li><a href="guonei.html">国内游</a></li>
           <li><a href="chujing.html">出境游</a></li>
-          <li><a href="youlun.html">邮轮度假</a></li>
         </ul>
       </div>
       <div>
@@ -262,18 +279,17 @@
           <li><a href="guonei.html">云南大理</a></li>
           <li><a href="guonei.html">海南海岛</a></li>
           <li><a href="chujing.html">欧洲多国</a></li>
-          <li><a href="youlun.html">邮轮度假</a></li>
         </ul>
       </div>
       <div>
         <h4>联系我们</h4>
         <p>服务热线：400-690-6676</p>
-        <p>咨询邮箱：service@tourjoy.example</p>
+        <p>咨询邮箱：service@btg-tours.example</p>
         <p>办公地址：城市旅游服务中心 3 层</p>
       </div>
     </div>
     <div class="footer-bottom">
-      © 2026 途悦国旅 TourJoy Travel · 本站为课程教学演示站点
+      © 2026 神舟国旅集团 BTG International Travel &amp; Tours · 本站为课程教学演示站点
     </div>
   </footer>
 
@@ -281,3 +297,4 @@
   <script src="js/main.js"></script>
 </body>
 </html>
+

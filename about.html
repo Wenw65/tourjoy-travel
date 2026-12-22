@@ -3,30 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>途悦国旅 - 关于我们 | 联系与咨询</title>
-  <meta name="description" content="了解途悦国旅的团队、服务优势与联系方式，在线提交出行咨询。">
+  <title>神舟国旅集团 - 关于我们 | 联系与咨询</title>
+  <meta name="description" content="了解神舟国旅集团的团队、服务优势与联系方式，在线提交出行咨询。">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <header class="site-header" id="siteHeader">
-    <div class="container nav-wrap">
+  <div class="top-bar">
+    <div class="container top-wrap">
+      <span class="top-left"><b>AAAAA级</b> 国际旅行社 · 业务许可证 L-BJ-CJ00080</span>
+      <span class="top-right">工作日 9:00-21:00 · 周末 9:00-18:00</span>
+    </div>
+  </div>
+  <div class="logo-bar">
+    <div class="container logo-wrap">
       <a class="logo" href="index.html">
-        <span class="logo-name">途悦<span>国旅</span></span>
-        <span class="logo-en">TOURJOY TRAVEL</span>
+        <img class="logo-img" src="images/logo.jpg" alt="神舟国旅集团">
       </a>
+      <form class="logo-search" id="globalSearch">
+        <div class="search-box">
+          <input type="text" id="globalSearchInput" placeholder="请输入目的地、线路或标签关键词">
+          <button type="submit">搜索</button>
+        </div>
+      </form>
+      <div class="hotline">
+        <span class="hotline-label">全国服务热线</span>
+        <span class="hotline-num">400-690-6676</span>
+      </div>
       <button class="menu-btn" id="menuBtn" aria-label="打开菜单">☰</button>
-      <nav class="main-nav" id="mainNav">
-        <ul>
-          <li><a href="index.html">首页</a></li>
+    </div>
+  </div>
+  <nav class="main-nav" id="mainNav">
+    <div class="container">
+      <ul>
+          <li><a href="index.html">主页</a></li>
           <li><a href="guonei.html">国内游</a></li>
           <li><a href="chujing.html">出境游</a></li>
-          <li><a href="youlun.html">邮轮度假</a></li>
+          <li><a href="visa.html">办签证</a></li>
           <li><a href="about.html" class="active">关于我们</a></li>
-        </ul>
-      </nav>
+      </ul>
     </div>
-  </header>
+  </nav>
 
   <section class="page-banner" style="background-image:url(images/p11.jpg)">
     <div class="container">
@@ -40,9 +57,9 @@
     <div class="container feature-wrap">
       <div class="feature-img reveal"><img src="images/p07.jpg" alt="旅行社团队出行风光"></div>
       <div class="feature-text reveal">
-        <span class="eyebrow" style="color:var(--orange);letter-spacing:4px;font-weight:700;">ABOUT TOURJOY</span>
+        <span class="eyebrow" style="color:var(--orange);letter-spacing:4px;font-weight:700;">ABOUT BTG</span>
         <h2>做游客放心托付的旅行伙伴</h2>
-        <p>途悦国旅是一家专注国内游、出境游与邮轮度假的综合性旅行社，围绕游客出行前、行程中与返程后的完整服务环节，提供线路推荐、行程安排、食宿预订与跟团陪同服务。</p>
+        <p>神舟国旅集团是一家专注国内游、出境游的综合性旅行社，围绕游客出行前、行程中与返程后的完整服务环节，提供线路推荐、行程安排、食宿预订与跟团陪同服务。</p>
         <p>团队坚持行程透明、纯玩无忧的原则，从目的地筛选到食宿用车逐一落实，力求让每一位游客都能轻松出行、安心游玩。</p>
         <ul class="feature-list">
           <li>多主题线路，覆盖家庭、朋友与个人出行</li>
@@ -93,7 +110,7 @@
         <h2>在线提交咨询</h2>
         <p>填写以下信息，专属顾问将尽快与您联系</p>
       </div>
-      <div class="form-card reveal" style="max-width:820px;margin:0 auto;">
+      <div class="form-card reveal">
         <form id="contactForm" novalidate>
           <div class="form-row">
             <div class="form-group">
@@ -111,7 +128,6 @@
               <option value="">请选择目的地类型</option>
               <option value="国内游">国内游</option>
               <option value="出境游">出境游</option>
-              <option value="邮轮度假">邮轮度假</option>
             </select>
           </div>
           <div class="form-group">
@@ -129,7 +145,8 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <div class="logo-name">途悦<span>国旅</span></div>
+        <div class="logo-name">神舟国旅集团</div>
+        <div class="logo-en">BTG International Travel &amp; Tours</div>
         <p>专注品质旅行，为游客甄选国内外热门目的地与精品线路，让每一次出发都值得回味。</p>
       </div>
       <div>
@@ -138,7 +155,6 @@
           <li><a href="index.html">首页</a></li>
           <li><a href="guonei.html">国内游</a></li>
           <li><a href="chujing.html">出境游</a></li>
-          <li><a href="youlun.html">邮轮度假</a></li>
         </ul>
       </div>
       <div>
@@ -147,18 +163,17 @@
           <li><a href="guonei.html">云南大理</a></li>
           <li><a href="guonei.html">海南海岛</a></li>
           <li><a href="chujing.html">欧洲多国</a></li>
-          <li><a href="youlun.html">邮轮度假</a></li>
         </ul>
       </div>
       <div>
         <h4>联系我们</h4>
         <p>服务热线：400-690-6676</p>
-        <p>咨询邮箱：service@tourjoy.example</p>
+        <p>咨询邮箱：service@btg-tours.example</p>
         <p>办公地址：城市旅游服务中心 3 层</p>
       </div>
     </div>
     <div class="footer-bottom">
-      © 2026 途悦国旅 TourJoy Travel · 本站为课程教学演示站点
+      © 2026 神舟国旅集团 BTG International Travel &amp; Tours · 本站为课程教学演示站点
     </div>
   </footer>
 
@@ -166,3 +181,4 @@
   <script src="js/main.js"></script>
 </body>
 </html>
+

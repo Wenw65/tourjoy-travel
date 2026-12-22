@@ -498,7 +498,7 @@ ul { list-style: none; }
 .stats {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #1E3A5F 0%, #2F6B63 18%, #38B28A 32%, #7FD8C4 46%, #BFE0F2 56%, #EDF7FC 62%, #8FC2E8 72%, #4F86C6 84%, #6E63B8 100%);
+  background: linear-gradient(135deg, #1E3A5F 0%, #2F6B63 18%, #38B28A 32%, #7FD8C4 46%, #BFE0F2 55%, #EAF5FB 60%, #7FB8E6 70%, #4F86C6 84%, #6E63B8 100%);
   background-size: 220% 220%;
   animation: aurora-flow 14s ease infinite;
   color: #fff;
@@ -536,7 +536,7 @@ ul { list-style: none; }
   -webkit-text-fill-color: transparent;
   color: transparent;
 }
-.stat p { margin-top: 6px; color: rgba(255, 255, 255, 0.85); }
+.stat p { margin-top: 6px; color: rgba(255, 255, 255, 0.9); text-shadow: 0 1px 3px rgba(20, 50, 70, 0.4); }
 
 /* ========== 优势服务 ========== */
 .advantage-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
@@ -624,13 +624,8 @@ ul { list-style: none; }
   gap: 24px;
   flex-wrap: wrap;
 }
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  flex-wrap: wrap;
-}
-.slogan-band h2 { font-size: 28px; letter-spacing: 2px; }
-.slogan-band p { color: rgba(255, 255, 255, 0.85); margin-top: 6px; }
+.slogan-band h2 { font-size: 28px; letter-spacing: 2px; text-shadow: 0 2px 6px rgba(20, 50, 70, 0.45); }
+.slogan-band p { color: rgba(255, 255, 255, 0.9); margin-top: 6px; text-shadow: 0 1px 3px rgba(20, 50, 70, 0.4); }
 
 /* ========== 详情页布局 ========== */
 .breadcrumb { font-size: 15px; color: var(--muted); padding: 18px 0 0; }

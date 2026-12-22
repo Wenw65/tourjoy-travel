@@ -112,17 +112,27 @@ document.addEventListener("DOMContentLoaded", function () {
   }, { threshold: 0.4 });
   counters.forEach(function (c) { countObserver.observe(c); });
 
-  /* 特效6：滚动渐入动画 */
+  /* 特效6：滚动渐入动画（无 JS / 观察者未触发时内容默认可见） */
   var revealEls = document.querySelectorAll(".reveal");
-  var revealObserver = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("show");
-        revealObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.12 });
-  revealEls.forEach(function (el) { revealObserver.observe(el); });
+  if ("IntersectionObserver" in window) {
+    revealEls.forEach(function (el) { el.classList.add("pre"); });
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.remove("pre");
+          entry.target.classList.add("show");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function (el) { revealObserver.observe(el); });
+    /* 兜底：超时后仍未进入视口的元素直接显示，避免离线环境下永久淡显 */
+    setTimeout(function () {
+      revealEls.forEach(function (el) { el.classList.remove("pre"); el.classList.add("show"); });
+    }, 2500);
+  } else {
+    revealEls.forEach(function (el) { el.classList.add("show"); });
+  }
 
   /* 特效7：留言表单校验与提交提示 */
   var form = document.getElementById("contactForm");

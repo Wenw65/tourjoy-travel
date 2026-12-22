@@ -498,7 +498,7 @@ ul { list-style: none; }
 .stats {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #1E3A5F 0%, #2F6B63 18%, #38B28A 32%, #7FD8C4 46%, #5FA9B8 58%, #4F86C6 76%, #6E63B8 100%);
+  background: linear-gradient(135deg, #1E3A5F 0%, #2F6B63 18%, #38B28A 32%, #7FD8C4 46%, #BFE0F2 56%, #EDF7FC 62%, #8FC2E8 72%, #4F86C6 84%, #6E63B8 100%);
   background-size: 220% 220%;
   animation: aurora-flow 14s ease infinite;
   color: #fff;
@@ -510,7 +510,7 @@ ul { list-style: none; }
   width: 280px;
   height: 280px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(127, 216, 196, 0.30), transparent 70%);
+  background: radial-gradient(circle, rgba(196, 232, 248, 0.34), rgba(127, 216, 196, 0.18) 55%, transparent 72%);
   top: -110px;
   right: -70px;
   animation: aurora-drift 16s ease-in-out infinite;
@@ -598,7 +598,7 @@ ul { list-style: none; }
 .slogan-band {
   position: relative;
   overflow: hidden;
-  background: var(--aurora-grad);
+  background: linear-gradient(135deg, #22405F 0%, #2F6B63 20%, #3FA68F 36%, #8FD0E6 56%, #EAF6FC 63%, #6FA8D8 78%, #5E57A8 100%);
   background-size: 220% 220%;
   animation: aurora-flow 13s ease infinite;
   color: #fff;
@@ -610,7 +610,7 @@ ul { list-style: none; }
   width: 260px;
   height: 260px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(127, 216, 196, 0.28), transparent 70%);
+  background: radial-gradient(circle, rgba(200, 233, 248, 0.32), rgba(127, 216, 196, 0.16) 55%, transparent 72%);
   top: -120px;
   left: -60px;
   animation: aurora-drift 17s ease-in-out infinite;
